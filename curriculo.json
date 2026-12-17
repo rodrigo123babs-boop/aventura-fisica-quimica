@@ -1,0 +1,2032 @@
+[
+  {
+    "id": "F31-01",
+    "subject": "Física",
+    "grade": 3,
+    "term": 1,
+    "pages": "29",
+    "title": "Matemática aplicada a la Física en mediciones",
+    "topics": [
+      {
+        "name": "Cifras significativas y redondeo de valores",
+        "theory": "Los dígitos significativos expresan la precisión de una medición; los ceros iniciales no cuentan. En productos y cocientes se conserva el menor número de cifras significativas; en sumas, la menor precisión decimal. Redondea al final."
+      },
+      {
+        "name": "Notación científica y prefijos numéricos",
+        "theory": "a×10ⁿ con 1≤|a|<10; kilo=10³, centi=10⁻², mili=10⁻³, micro=10⁻⁶, nano=10⁻⁹. Los exponentes se suman al multiplicar."
+      },
+      {
+        "name": "Magnitudes y unidades de medida",
+        "theory": "Magnitud es una propiedad cuantificable. SI: m, kg, s, A, K, mol, cd; derivadas como m/s y N=kg·m/s²."
+      },
+      {
+        "name": "Conversión de unidades",
+        "theory": "Multiplica por factores equivalentes a uno, cancelando unidades; en áreas y volúmenes eleva el factor al cuadrado o cubo."
+      },
+      {
+        "name": "Determinación de perímetros, áreas y volúmenes",
+        "theory": "P rectángulo=2(a+b), A=ab; círculo A=πr²; cilindro V=πr²h; esfera V=4πr³/3. 1 L=10⁻³ m³."
+      }
+    ],
+    "example": {
+      "question": "Convierte 72 km/h a m/s.",
+      "solution": "72×1000/3600=20 m/s."
+    },
+    "exercise": {
+      "question": "Convierte 36 km/h a m/s.",
+      "solution": "10 m/s"
+    }
+  },
+  {
+    "id": "F31-02",
+    "subject": "Física",
+    "grade": 3,
+    "term": 1,
+    "pages": "29",
+    "title": "Mediciones y errores en las experiencias productivas",
+    "topics": [
+      {
+        "name": "Precisión y exactitud",
+        "theory": "Precisión es concordancia entre medidas repetidas; exactitud, cercanía al valor de referencia. Una serie puede ser precisa y sesgada."
+      },
+      {
+        "name": "Errores, tipos y clasificación de errores",
+        "theory": "Sistemáticos desplazan resultados; aleatorios dispersan; groseros provienen de equivocaciones. Error absoluto |x−xref|, relativo absoluto dividido entre |xref|, porcentual ×100. La incertidumbre expresa rango estimado, no necesariamente error conocido."
+      }
+    ],
+    "example": {
+      "question": "Se mide 9,8 cm frente a 10,0 cm de referencia. Calcula error porcentual.",
+      "solution": "0,2/10×100=2 %."
+    },
+    "exercise": {
+      "question": "Se mide 49 g frente a 50 g. Error absoluto y porcentual.",
+      "solution": "1 g; 2 %"
+    }
+  },
+  {
+    "id": "F31-03",
+    "subject": "Física",
+    "grade": 3,
+    "term": 1,
+    "pages": "29",
+    "title": "Trigonometría básica aplicada a la Física",
+    "topics": [
+      {
+        "name": "Teorema de Pitágoras",
+        "theory": "En triángulo rectángulo c²=a²+b², c hipotenusa."
+      },
+      {
+        "name": "Funciones trigonométricas",
+        "theory": "sen θ=opuesto/hipotenusa, cos θ=adyacente/hipotenusa, tan θ=opuesto/adyacente; usa grados o radianes coherentes."
+      },
+      {
+        "name": "Ley de senos y cosenos",
+        "theory": "a/sen A=b/sen B=c/sen C; c²=a²+b²−2ab cos C. Aplicables a triángulos no rectángulos."
+      }
+    ],
+    "example": {
+      "question": "Una rampa sube 3 m y avanza 4 m. Halla longitud y ángulo.",
+      "solution": "c=√(9+16)=5 m; θ=arctan(3/4)=36,87°."
+    },
+    "exercise": {
+      "question": "Catetos 5 y 12 m, hipotenusa.",
+      "solution": "13 m"
+    }
+  },
+  {
+    "id": "F32-04",
+    "subject": "Física",
+    "grade": 3,
+    "term": 2,
+    "pages": "29",
+    "title": "Análisis vectorial I (métodos gráficos)",
+    "topics": [
+      {
+        "name": "Magnitudes escalares y vectoriales",
+        "theory": "Una escalar posee valor y unidad; vector requiere módulo, dirección y sentido (ej. desplazamiento, fuerza)."
+      },
+      {
+        "name": "Clasificación de vectores",
+        "theory": "Libres, deslizantes, ligados, colineales, concurrentes, paralelos, opuestos y unitarios; un vector nulo tiene módulo cero."
+      },
+      {
+        "name": "Operaciones vectoriales por métodos gráficos (triángulo, polígono y paralelogramo)",
+        "theory": "Dibuja a escala; coloca origen del siguiente en extremo del anterior. Resultante va del origen inicial al extremo final. Paralelogramo: diagonal desde origen común. Restar es sumar el opuesto."
+      }
+    ],
+    "example": {
+      "question": "Dos desplazamientos perpendiculares de 3 y 4 m. Resultante.",
+      "solution": "√(3²+4²)=5 m; dibuja a escala 1 cm/m."
+    },
+    "exercise": {
+      "question": "Dos desplazamientos colineales 9 m este y 4 m oeste.",
+      "solution": "5 m este"
+    }
+  },
+  {
+    "id": "F32-05",
+    "subject": "Física",
+    "grade": 3,
+    "term": 2,
+    "pages": "29",
+    "title": "Análisis vectorial II (métodos analíticos)",
+    "topics": [
+      {
+        "name": "Resolución de vectores por métodos trigonométricos",
+        "theory": "Rx=ΣAx, Ry=ΣAy; R=√(Rx²+Ry²); dirección atan2(Ry,Rx)."
+      },
+      {
+        "name": "Descomposición vectorial en el plano y en el espacio",
+        "theory": "Ax=A cos θ, Ay=A sen θ; en 3D A=(Ax,Ay,Az), módulo √(Ax²+Ay²+Az²)."
+      },
+      {
+        "name": "Vectores unitarios (operaciones)",
+        "theory": "i,j,k indican ejes; unitario de A es A/|A| si no es nulo. Suma y resta componente a componente."
+      },
+      {
+        "name": "Producto escalar y vectorial",
+        "theory": "A·B=AxBx+AyBy+AzBz=AB cos θ; A×B es perpendicular y módulo AB sen θ; sentido regla mano derecha."
+      }
+    ],
+    "example": {
+      "question": "A=(3,4,0), B=(2,0,0). Calcula A·B.",
+      "solution": "3×2+4×0=6."
+    },
+    "exercise": {
+      "question": "A=(2,3,0), B=(0,4,0). A×B.",
+      "solution": "(0,0,8)"
+    }
+  },
+  {
+    "id": "F33-06",
+    "subject": "Física",
+    "grade": 3,
+    "term": 3,
+    "pages": "29",
+    "title": "Ondas",
+    "topics": [
+      {
+        "name": "Características de una onda (longitud, período y frecuencia)",
+        "theory": "Una perturbación transporta energía; λ distancia entre puntos en fase, T tiempo de ciclo, f=1/T, v=λf. Amplitud es máximo desplazamiento."
+      },
+      {
+        "name": "Clasificación de ondas mecánicas y electromagnéticas",
+        "theory": "Mecánicas necesitan medio (sonido); electromagnéticas se propagan en vacío. Transversales oscilan perpendicularmente; longitudinales, en dirección de propagación."
+      },
+      {
+        "name": "Ondas de sonido",
+        "theory": "Compresiones y rarefacciones; frecuencia determina tono, intensidad se relaciona con amplitud. Ultrasonido supera 20 kHz."
+      },
+      {
+        "name": "Velocidad del sonido en diferentes materiales",
+        "theory": "Depende de elasticidad, densidad y temperatura; aire a 20 °C ≈343 m/s, agua ≈1480 m/s, acero ≈5900 m/s (aproximados)."
+      },
+      {
+        "name": "Manifestación de la luz como onda, velocidad de la luz",
+        "theory": "Luz electromagnética, c≈3×10⁸ m/s en vacío; v=c/n en medio."
+      },
+      {
+        "name": "Espectro electromagnético",
+        "theory": "Radio, microondas, infrarrojo, visible, ultravioleta, rayos X, gamma, en frecuencia creciente."
+      },
+      {
+        "name": "Efecto fotoeléctrico",
+        "theory": "Fotones con E=hf pueden liberar electrones si hf≥φ; Kmax=hf−φ. Intensidad no reemplaza frecuencia umbral."
+      },
+      {
+        "name": "El satélite TKSAT-1 (Túpac Katari) y telecomunicaciones en Bolivia",
+        "theory": "Satélite geoestacionario de comunicaciones que recibe y retransmite señales de radio; permite servicios de conectividad mediante estaciones terrestres."
+      }
+    ],
+    "example": {
+      "question": "Una onda sonora tiene f=200 Hz y v=340 m/s. Halla λ.",
+      "solution": "λ=v/f=1,7 m."
+    },
+    "exercise": {
+      "question": "Una onda de λ=2 m y f=5 Hz. Rapidez.",
+      "solution": "10 m/s"
+    }
+  },
+  {
+    "id": "F33-07",
+    "subject": "Física",
+    "grade": 3,
+    "term": 3,
+    "pages": "30",
+    "title": "Óptica geométrica",
+    "topics": [
+      {
+        "name": "Leyes de reflexión",
+        "theory": "Ángulo incidente y reflejado iguales, medidos desde la normal; rayos y normal coplanares."
+      },
+      {
+        "name": "Índice de refracción",
+        "theory": "n=c/v, adimensional; en materiales ordinarios n≥1."
+      },
+      {
+        "name": "Leyes de refracción",
+        "theory": "n₁ sen θ₁=n₂ sen θ₂ (Snell); si entra a mayor n se acerca a normal. Reflexión interna total si n₁>n₂ y θ₁ supera ángulo crítico."
+      },
+      {
+        "name": "Espejos planos",
+        "theory": "Imagen virtual, derecha, tamaño igual y distancia detrás igual a distancia objeto."
+      },
+      {
+        "name": "Espejos esféricos",
+        "theory": "Cóncavos convergentes y convexos divergentes; foco f=R/2 en aproximación paraxial."
+      },
+      {
+        "name": "Ecuaciones de espejos",
+        "theory": "1/f=1/do+1/di; aumento m=−di/do. Convención: f positivo convergente, di positivo imagen real."
+      },
+      {
+        "name": "Lentes delgadas",
+        "theory": "Desvían rayos por refracción, grosor pequeño respecto a distancias."
+      },
+      {
+        "name": "Tipos de lentes",
+        "theory": "Convergentes (f>0), divergentes (f<0); pueden formar imágenes reales o virtuales según posición."
+      },
+      {
+        "name": "Ecuación de lentes",
+        "theory": "1/f=1/do+1/di; m=−di/do, con signos coherentes."
+      }
+    ],
+    "example": {
+      "question": "Lente convergente f=10 cm y do=30 cm. Imagen.",
+      "solution": "1/di=1/10−1/30=1/15; di=15 cm real e invertida."
+    },
+    "exercise": {
+      "question": "Espejo plano: objeto a 2 m. Distancia objeto-imagen.",
+      "solution": "4 m"
+    }
+  },
+  {
+    "id": "F33-08",
+    "subject": "Física",
+    "grade": 3,
+    "term": 3,
+    "pages": "30",
+    "title": "Calor y temperatura",
+    "topics": [
+      {
+        "name": "Escalas termométricas",
+        "theory": "Temperatura mide estado térmico; T(K)=t(°C)+273,15; °F=1,8°C+32. Calor es energía transferida por diferencia de temperatura."
+      },
+      {
+        "name": "Dilatación térmica lineal, superficial y volumétrica",
+        "theory": "ΔL=αL₀ΔT, ΔA≈2αA₀ΔT, ΔV≈3αV₀ΔT para sólidos isotrópicos y pequeños cambios."
+      },
+      {
+        "name": "Calor específico de los cuerpos",
+        "theory": "Q=mcΔT, c en J/(kg·K); cambios de fase Q=mL sin cambio de temperatura ideal a presión constante."
+      },
+      {
+        "name": "Impacto del cambio climático en Bolivia",
+        "theory": "El aumento de gases de efecto invernadero altera el balance energético; puede afectar glaciares, recursos hídricos y riesgos de sequía/inundación. Mitigar emisiones y adaptarse son estrategias distintas."
+      }
+    ],
+    "example": {
+      "question": "Calienta 0,5 kg de agua 10 °C, c=4180 J/(kg·K).",
+      "solution": "Q=0,5×4180×10=20900 J."
+    },
+    "exercise": {
+      "question": "Convierte 25 °C a K.",
+      "solution": "298,15 K"
+    }
+  },
+  {
+    "id": "F41-09",
+    "subject": "Física",
+    "grade": 4,
+    "term": 1,
+    "pages": "30-31",
+    "title": "El movimiento como principio fundamental del universo y el cosmos",
+    "topics": [
+      {
+        "name": "Movimiento",
+        "theory": "Cambio de posición respecto a referencia en el tiempo."
+      },
+      {
+        "name": "Elementos del movimiento",
+        "theory": "posición, trayectoria, desplazamiento: Posición x o r localiza; trayectoria es camino; desplazamiento Δr=rf−ri."
+      },
+      {
+        "name": "Sistemas de referencia",
+        "theory": "Origen, ejes y reloj; reposo y movimiento son relativos."
+      },
+      {
+        "name": "Distancia y desplazamiento",
+        "theory": "Distancia es longitud recorrida no negativa; desplazamiento vectorial puede anularse."
+      },
+      {
+        "name": "Rapidez y velocidad",
+        "theory": "Rapidez media=d/t; velocidad media=Δr/Δt; instantánea es límite cuando Δt tiende a cero."
+      }
+    ],
+    "example": {
+      "question": "Camina 100 m este y 60 m oeste en 40 s.",
+      "solution": "Distancia 160 m; desplazamiento 40 m este; rapidez 4 m/s, velocidad 1 m/s este."
+    },
+    "exercise": {
+      "question": "Vuelta completa de 400 m en 80 s. Rapidez y velocidad media.",
+      "solution": "5 m/s; 0 m/s"
+    }
+  },
+  {
+    "id": "F41-10",
+    "subject": "Física",
+    "grade": 4,
+    "term": 1,
+    "pages": "31",
+    "title": "Movimiento rectilíneo uniforme (MRU)",
+    "topics": [
+      {
+        "name": "Características del MRU",
+        "theory": "Trayectoria recta y velocidad constante, a=0."
+      },
+      {
+        "name": "Modelo matemático",
+        "theory": "x=x₀+vt; Δx=vΔt."
+      },
+      {
+        "name": "Representaciones gráficas del MRU (v-t; x-t)",
+        "theory": "x-t recta de pendiente v; v-t horizontal, área algebraica es desplazamiento."
+      },
+      {
+        "name": "Tiempo de encuentro y alcance",
+        "theory": "Igualar posiciones con mismo origen y reloj; para acercamiento t=d/(v₁+v₂), alcance t=d/(v_rápida−v_lenta)."
+      },
+      {
+        "name": "Aplicación del MRU en la vida cotidiana",
+        "theory": "Estima tiempos de traslado a velocidad aproximadamente constante; el modelo ignora paradas y aceleraciones."
+      }
+    ],
+    "example": {
+      "question": "Dos móviles separados 150 m se acercan a 10 y 5 m/s.",
+      "solution": "t=150/(10+5)=10 s."
+    },
+    "exercise": {
+      "question": "Un móvil a 12 m/s durante 25 s. Distancia.",
+      "solution": "300 m"
+    }
+  },
+  {
+    "id": "F41-11",
+    "subject": "Física",
+    "grade": 4,
+    "term": 1,
+    "pages": "31",
+    "title": "Movimiento rectilíneo uniformemente variado (MRUV)",
+    "topics": [
+      {
+        "name": "Características del MRUV",
+        "theory": "Trayectoria recta con aceleración constante."
+      },
+      {
+        "name": "Aceleración y desaceleración",
+        "theory": "a=Δv/Δt; disminuye rapidez cuando v y a tienen signos opuestos."
+      },
+      {
+        "name": "Modelos matemáticos",
+        "theory": "v=v₀+at; x=x₀+v₀t+at²/2; v²=v₀²+2aΔx."
+      },
+      {
+        "name": "Representaciones gráficas (v-t; x-t; a-t)",
+        "theory": "Pendiente de x-t es v; v-t recta pendiente a; a-t horizontal; área bajo v-t es Δx."
+      },
+      {
+        "name": "Aplicación del MRUV en la vida cotidiana",
+        "theory": "Frenado ideal con a constante; distancia de frenado v₀²/(2|a|), sin incluir reacción."
+      }
+    ],
+    "example": {
+      "question": "Parte del reposo con a=2 m/s² durante 5 s.",
+      "solution": "v=10 m/s; Δx=25 m."
+    },
+    "exercise": {
+      "question": "v₀=20 m/s, a=−4 m/s². Tiempo hasta parar.",
+      "solution": "5 s"
+    }
+  },
+  {
+    "id": "F42-12",
+    "subject": "Física",
+    "grade": 4,
+    "term": 2,
+    "pages": "30-31",
+    "title": "Movimiento vertical como fenómeno gravitacional",
+    "topics": [
+      {
+        "name": "Características del movimiento vertical",
+        "theory": "Caída libre y lanzamiento vertical sin aire; aceleración hacia abajo."
+      },
+      {
+        "name": "Aceleración de la gravedad",
+        "theory": "g≈9,8 m/s² cerca de la superficie; varía con altitud y latitud. En ejercicios se indica valor."
+      },
+      {
+        "name": "Modelos matemáticos",
+        "theory": "Eje arriba positivo: y=y₀+v₀t−gt²/2, v=v₀−gt, v²=v₀²−2gΔy. En cima v=0."
+      },
+      {
+        "name": "Análisis de gráficas",
+        "theory": "y-t parábola cóncava abajo, v-t recta pendiente −g, a-t horizontal en −g."
+      }
+    ],
+    "example": {
+      "question": "Lanza verticalmente a 20 m/s con g=10 m/s².",
+      "solution": "t cima=2 s; h=20 m; retorno al nivel inicial en 4 s."
+    },
+    "exercise": {
+      "question": "Cae desde reposo 45 m, g=10. Tiempo.",
+      "solution": "3 s"
+    }
+  },
+  {
+    "id": "F42-13",
+    "subject": "Física",
+    "grade": 4,
+    "term": 2,
+    "pages": "31",
+    "title": "Movimiento parabólico",
+    "topics": [
+      {
+        "name": "Características del movimiento parabólico",
+        "theory": "Movimiento compuesto bajo gravedad uniforme sin aire, trayectoria parabólica."
+      },
+      {
+        "name": "Principio de independencia de movimientos",
+        "theory": "Horizontal vₓ=v₀ cos θ constante; vertical vᵧ=v₀ sen θ−gt; comparten tiempo."
+      },
+      {
+        "name": "Modelos matemáticos",
+        "theory": "x=v₀cosθ·t; y=y₀+v₀senθ·t−gt²/2; a igual altura T=2v₀senθ/g, H=v₀²sen²θ/(2g), R=v₀²sen(2θ)/g; y=y₀+x tanθ−gx²/(2v₀²cos²θ)."
+      }
+    ],
+    "example": {
+      "question": "v₀=20 m/s, θ=30°, g=10, misma altura.",
+      "solution": "T=2 s; H=5 m; R≈34,6 m."
+    },
+    "exercise": {
+      "question": "Lanzamiento horizontal a 6 m/s desde 20 m, g=10. Alcance.",
+      "solution": "12 m"
+    }
+  },
+  {
+    "id": "F43-14",
+    "subject": "Física",
+    "grade": 4,
+    "term": 3,
+    "pages": "30",
+    "title": "Movimiento circular uniforme (MCU)",
+    "topics": [
+      {
+        "name": "Características del MCU",
+        "theory": "Radio y rapidez constantes; velocidad cambia de dirección. Ángulo en radianes; una vuelta=2π."
+      },
+      {
+        "name": "Modelos matemáticos",
+        "theory": "s=rθ, ω=Δθ/Δt, v=rω, T=2π/ω, f=1/T, a_c=v²/r=ω²r dirigida al centro."
+      }
+    ],
+    "example": {
+      "question": "Radio 0,5 m, 2 vueltas/s.",
+      "solution": "ω=4π rad/s; v=2π m/s; a_c=8π² m/s²."
+    },
+    "exercise": {
+      "question": "r=2 m, ω=3 rad/s. Rapidez y aceleración centrípeta.",
+      "solution": "6 m/s; 18 m/s²"
+    }
+  },
+  {
+    "id": "F43-15",
+    "subject": "Física",
+    "grade": 4,
+    "term": 3,
+    "pages": "31",
+    "title": "Movimiento circular uniformemente variado (MCUV)",
+    "topics": [
+      {
+        "name": "Características del MCUV",
+        "theory": "Aceleración angular α constante; aceleración tangencial rα y centrípeta rω²."
+      },
+      {
+        "name": "Modelos matemáticos",
+        "theory": "ω=ω₀+αt; θ=θ₀+ω₀t+αt²/2; ω²=ω₀²+2αΔθ."
+      },
+      {
+        "name": "Transmisión del movimiento",
+        "theory": "Correas sin deslizamiento y engranajes en contacto tienen igual rapidez tangencial; ω₁r₁=ω₂r₂ en magnitud; engranajes externos giran en sentidos opuestos."
+      }
+    ],
+    "example": {
+      "question": "Parte del reposo con α=2 rad/s² por 4 s.",
+      "solution": "ω=8 rad/s; Δθ=16 rad."
+    },
+    "exercise": {
+      "question": "Engranaje r=4 cm a 10 rad/s acoplado a r=8 cm. Rapidez angular.",
+      "solution": "5 rad/s"
+    }
+  },
+  {
+    "id": "F51-16",
+    "subject": "Física",
+    "grade": 5,
+    "term": 1,
+    "pages": "32",
+    "title": "Fuerzas en equilibrio y su interacción con la naturaleza",
+    "topics": [
+      {
+        "name": "Nociones de estática",
+        "theory": "Estudia equilibrio traslacional y rotacional."
+      },
+      {
+        "name": "Concepto y clases de fuerza",
+        "theory": "Interacción vectorial; contacto (normal, fricción, tensión) y a distancia (gravitatoria, eléctrica). Unidad N."
+      },
+      {
+        "name": "Diferencia entre masa y peso",
+        "theory": "Masa kg, inercia; peso P=mg en N, hacia centro terrestre."
+      },
+      {
+        "name": "Diagramas de cuerpo libre",
+        "theory": "Aísla objeto y dibuja solo fuerzas externas sobre él; escoge ejes."
+      },
+      {
+        "name": "Leyes de Newton (primera y tercera)",
+        "theory": "Sin fuerza neta, v constante; acción-reacción son fuerzas iguales y opuestas en cuerpos distintos."
+      },
+      {
+        "name": "Condiciones de equilibrio",
+        "theory": "ΣF=0 y Στ=0; τ=rF senθ respecto a pivote."
+      },
+      {
+        "name": "Máquinas simples",
+        "theory": "Palancas, poleas, plano inclinado, rueda-eje; ventaja ideal reduce fuerza aumentando recorrido, no trabajo."
+      }
+    ],
+    "example": {
+      "question": "Palanca con carga 120 N a 0,2 m y esfuerzo a 0,6 m.",
+      "solution": "F×0,6=120×0,2; F=40 N."
+    },
+    "exercise": {
+      "question": "Masa 8 kg, g=10. Peso.",
+      "solution": "80 N"
+    }
+  },
+  {
+    "id": "F51-17",
+    "subject": "Física",
+    "grade": 5,
+    "term": 1,
+    "pages": "32",
+    "title": "Dinámica lineal en los procesos productivos",
+    "topics": [
+      {
+        "name": "Causas generadoras del movimiento",
+        "theory": "Fuerza neta cambia velocidad; no se requiere fuerza neta para mantener MRU."
+      },
+      {
+        "name": "Segunda ley de Newton",
+        "theory": "ΣF=ma para masa constante en sistema inercial."
+      },
+      {
+        "name": "Fuerzas de rozamiento o fricción",
+        "theory": "Estática se ajusta hasta μsN; cinética μkN, opuesta al deslizamiento."
+      },
+      {
+        "name": "Poleas",
+        "theory": "Ideal sin masa ni roce, tensión igual en una cuerda; polea móvil sostenida por n tramos reduce fuerza a P/n."
+      },
+      {
+        "name": "Ley de Hooke",
+        "theory": "F=−kx dentro del rango elástico; k en N/m."
+      }
+    ],
+    "example": {
+      "question": "Masa 5 kg, empuje 30 N, fricción 10 N.",
+      "solution": "Fnet=20 N; a=4 m/s²."
+    },
+    "exercise": {
+      "question": "Resorte k=200 N/m estirado 0,05 m. Magnitud de fuerza.",
+      "solution": "10 N"
+    }
+  },
+  {
+    "id": "F51-18",
+    "subject": "Física",
+    "grade": 5,
+    "term": 1,
+    "pages": "32",
+    "title": "Dinámica circular en el avance tecnológico",
+    "topics": [
+      {
+        "name": "Características",
+        "theory": "Movimiento curvo exige componente radial neta; a_c=v²/r."
+      },
+      {
+        "name": "Fuerza centrípeta y centrífuga",
+        "theory": "F_c=mv²/r es resultante hacia centro; centrífuga es fuerza ficticia en marco giratorio, no pareja de tercera ley."
+      },
+      {
+        "name": "Curvas peraltadas",
+        "theory": "Sin rozamiento y rapidez de diseño, tanθ=v²/(rg); inclinación aporta componente radial de normal."
+      },
+      {
+        "name": "Ley de gravitación universal",
+        "theory": "F=Gm₁m₂/r², G≈6,674×10⁻¹¹ N·m²/kg²; r entre centros."
+      },
+      {
+        "name": "Leyes de Kepler",
+        "theory": "Órbitas elípticas con Sol en foco; áreas iguales en tiempos iguales; T² proporcional a a³ para mismo cuerpo central."
+      }
+    ],
+    "example": {
+      "question": "m=2 kg, v=6 m/s, r=3 m.",
+      "solution": "F_c=2×36/3=24 N."
+    },
+    "exercise": {
+      "question": "Si se duplica distancia entre dos masas, ¿cómo cambia atracción?",
+      "solution": "Se reduce a la cuarta parte"
+    }
+  },
+  {
+    "id": "F52-19",
+    "subject": "Física",
+    "grade": 5,
+    "term": 2,
+    "pages": "32",
+    "title": "El trabajo mecánico y sus aplicaciones en el entorno industrial",
+    "topics": [
+      {
+        "name": "Concepto de trabajo mecánico",
+        "theory": "Energía transferida por fuerza a través de desplazamiento; J=N·m."
+      },
+      {
+        "name": "Trabajo efectuado por fuerza constante",
+        "theory": "W=Fd cosθ; positivo a favor, negativo en contra, nulo perpendicular."
+      },
+      {
+        "name": "Trabajo efectuado por fuerza variable",
+        "theory": "Área algebraica bajo gráfica Fₓ-x; W=∫Fₓ dx. Resorte desde 0 a x requiere kx²/2 de trabajo externo cuasiestático."
+      }
+    ],
+    "example": {
+      "question": "F=50 N, d=4 m, θ=60°.",
+      "solution": "W=50×4×0,5=100 J."
+    },
+    "exercise": {
+      "question": "F=20 N perpendicular a desplazamiento 5 m.",
+      "solution": "0 J"
+    }
+  },
+  {
+    "id": "F52-20",
+    "subject": "Física",
+    "grade": 5,
+    "term": 2,
+    "pages": "32",
+    "title": "La energía mecánica sostenible y sustentable en la comunidad",
+    "topics": [
+      {
+        "name": "Concepto de energía",
+        "theory": "Capacidad de producir cambios; magnitud escalar conservada en sistemas aislados."
+      },
+      {
+        "name": "Energías alternativas",
+        "theory": "Solar, eólica, geotérmica e hidroeléctrica aprovechan fuentes naturales; impactos y disponibilidad dependen de contexto."
+      },
+      {
+        "name": "Producción eólica y fotovoltaica en Bolivia",
+        "theory": "Aerogeneradores convierten energía del viento en electricidad; celdas fotovoltaicas convierten radiación solar. Ejemplos: parque eólico Qollpana y planta solar Oruro, sin indicar capacidad actual."
+      },
+      {
+        "name": "Energía mecánica",
+        "theory": "Ec=mv²/2, Ep gravitatoria=mgh cerca superficie, Ep elástica=kx²/2."
+      },
+      {
+        "name": "Conservación de la energía mecánica",
+        "theory": "Ec+Ep constante si solo realizan trabajo fuerzas conservativas; fricción transforma energía mecánica en interna."
+      },
+      {
+        "name": "Teorema trabajo–energía",
+        "theory": "Wnet=ΔEc."
+      }
+    ],
+    "example": {
+      "question": "Masa 2 kg cae de 5 m desde reposo, g=10, sin aire.",
+      "solution": "Ep=100 J; Ec final=100 J; v=10 m/s."
+    },
+    "exercise": {
+      "question": "Masa 4 kg a 3 m/s. Energía cinética.",
+      "solution": "18 J"
+    }
+  },
+  {
+    "id": "F52-21",
+    "subject": "Física",
+    "grade": 5,
+    "term": 2,
+    "pages": "32",
+    "title": "Potencia mecánica en el desarrollo industrial",
+    "topics": [
+      {
+        "name": "Concepto de potencia mecánica",
+        "theory": "P=W/t media, watt=J/s."
+      },
+      {
+        "name": "Relación entre potencia y velocidad",
+        "theory": "Instantánea P=F·v=Fv cosθ."
+      },
+      {
+        "name": "Rendimiento de una máquina",
+        "theory": "η=E útil/E entrada×100 % o P útil/P entrada; pérdidas por calor y fricción."
+      }
+    ],
+    "example": {
+      "question": "Máquina consume 1000 W y entrega 750 W.",
+      "solution": "η=75 %."
+    },
+    "exercise": {
+      "question": "Elevar 200 N a 3 m en 4 s. Potencia útil.",
+      "solution": "150 W"
+    }
+  },
+  {
+    "id": "F53-22",
+    "subject": "Física",
+    "grade": 5,
+    "term": 3,
+    "pages": "32",
+    "title": "Impulso y cantidad de movimiento",
+    "topics": [
+      {
+        "name": "Impulso mecánico",
+        "theory": "J=Fmedia Δt, área bajo F-t, unidad N·s."
+      },
+      {
+        "name": "Cantidad de movimiento lineal",
+        "theory": "p=mv vectorial, kg·m/s."
+      },
+      {
+        "name": "Impulso y cantidad de movimiento",
+        "theory": "Jnet=Δp."
+      },
+      {
+        "name": "Conservación de cantidad de movimiento",
+        "theory": "Σp inicial=Σp final cuando impulso externo neto es despreciable."
+      },
+      {
+        "name": "Colisiones elásticas en una y dos dimensiones",
+        "theory": "Conservan momento y energía cinética; en 2D se conserva cada componente de p; no basta sumar módulos."
+      },
+      {
+        "name": "Coeficiente de restitución",
+        "theory": "e=rapidez relativa de separación/aproximación a lo largo de línea de impacto; e=1 elástico ideal, e=0 perfectamente inelástico."
+      },
+      {
+        "name": "Colisiones inelásticas",
+        "theory": "Conservan p si aisladas, no Ec; perfectamente inelásticas los cuerpos quedan unidos."
+      }
+    ],
+    "example": {
+      "question": "2 kg a 6 m/s choca y se une a 4 kg quietos.",
+      "solution": "p=12; vf=12/6=2 m/s."
+    },
+    "exercise": {
+      "question": "Impulso de 10 N durante 0,3 s.",
+      "solution": "3 N·s"
+    }
+  },
+  {
+    "id": "F53-23",
+    "subject": "Física",
+    "grade": 5,
+    "term": 3,
+    "pages": "32",
+    "title": "Hidrostática",
+    "topics": [
+      {
+        "name": "Nociones básicas de mecánica de fluidos",
+        "theory": "ρ=m/V, densidad relativa=ρ/ρagua, peso específico γ=ρg."
+      },
+      {
+        "name": "Presión de fluidos en reposo",
+        "theory": "p=F/A; p=p₀+ρgh en fluido uniforme, aumenta con profundidad."
+      },
+      {
+        "name": "Presión atmosférica",
+        "theory": "Presión por columna de aire; ≈101325 Pa al nivel del mar estándar, menor en altura."
+      },
+      {
+        "name": "Principio de Pascal",
+        "theory": "Incremento de presión aplicado a fluido confinado se transmite en todas direcciones."
+      },
+      {
+        "name": "Prensa hidráulica",
+        "theory": "F₁/A₁=F₂/A₂ ideal; A₁d₁=A₂d₂."
+      },
+      {
+        "name": "Principio de Arquímedes",
+        "theory": "Empuje E=ρfluido g Vdesplazado; equilibrio de flotación E=peso."
+      }
+    ],
+    "example": {
+      "question": "Agua ρ=1000 kg/m³, h=2 m, g=10. Presión manométrica.",
+      "solution": "p=1000×10×2=20000 Pa."
+    },
+    "exercise": {
+      "question": "Un cuerpo desplaza 0,003 m³ de agua, g=10. Empuje.",
+      "solution": "30 N"
+    }
+  },
+  {
+    "id": "F53-24",
+    "subject": "Física",
+    "grade": 5,
+    "term": 3,
+    "pages": "32",
+    "title": "Hidrodinámica",
+    "topics": [
+      {
+        "name": "Flujo de fluido en movimiento",
+        "theory": "Caudal Q=V/t=Av para flujo uniforme; m³/s. Laminar ordenado, turbulento irregular."
+      },
+      {
+        "name": "Ecuación de continuidad",
+        "theory": "A₁v₁=A₂v₂ para fluido incompresible estacionario."
+      },
+      {
+        "name": "Ecuación de Bernoulli y aplicación",
+        "theory": "p+ρv²/2+ρgh constante sobre línea de corriente en flujo ideal estacionario; aplica a tubos y diferencias de presión."
+      },
+      {
+        "name": "Teorema de Torricelli",
+        "theory": "v=√(2gh) ideal para orificio pequeño bajo superficie libre, misma presión externa."
+      }
+    ],
+    "example": {
+      "question": "Tubo A₁=4 cm², v₁=2 m/s, A₂=1 cm².",
+      "solution": "v₂=8 m/s."
+    },
+    "exercise": {
+      "question": "Orificio a 1,25 m bajo agua, g=10. Rapidez ideal.",
+      "solution": "5 m/s"
+    }
+  },
+  {
+    "id": "F61-25",
+    "subject": "Física",
+    "grade": 6,
+    "term": 1,
+    "pages": "33",
+    "title": "Electrostática como fenómeno de la naturaleza",
+    "topics": [
+      {
+        "name": "Nociones básicas de fenómenos eléctricos",
+        "theory": "Cargas iguales se repelen y opuestas atraen; carga total se conserva."
+      },
+      {
+        "name": "Carga eléctrica en el átomo",
+        "theory": "Protón +e, electrón −e, neutrón neutro; e≈1,602×10⁻¹⁹ C. Ion gana o pierde electrones."
+      },
+      {
+        "name": "Fenómenos de electrización",
+        "theory": "Por frotamiento, contacto e inducción; conductores redistribuyen carga, aislantes limitan movimiento."
+      },
+      {
+        "name": "Ley cualitativa y cuantitativa de la electrostática (Coulomb)",
+        "theory": "F=k|q₁q₂|/r², k≈9×10⁹ N·m²/C² en vacío; dirección línea entre cargas."
+      }
+    ],
+    "example": {
+      "question": "q₁=2 μC, q₂=3 μC, r=0,3 m en vacío.",
+      "solution": "F=9×10⁹×6×10⁻¹²/0,09=0,6 N, repulsiva."
+    },
+    "exercise": {
+      "question": "Dos cargas de 1 μC a 0,1 m. Fuerza.",
+      "solution": "0,9 N"
+    }
+  },
+  {
+    "id": "F61-26",
+    "subject": "Física",
+    "grade": 6,
+    "term": 1,
+    "pages": "33",
+    "title": "Campo eléctrico y las fuerzas eléctricas",
+    "topics": [
+      {
+        "name": "Intensidad del campo eléctrico",
+        "theory": "E=F/q de prueba positiva, N/C; F=qE, sentido se invierte si q negativa."
+      },
+      {
+        "name": "Campo eléctrico de carga puntual",
+        "theory": "E=k|Q|/r², radial hacia fuera si Q positiva y hacia dentro si negativa."
+      },
+      {
+        "name": "Líneas de fuerza",
+        "theory": "Tangentes indican dirección, densidad relativa intensidad; no se cruzan, salen de positivas y llegan a negativas o infinito."
+      },
+      {
+        "name": "Principio de superposición",
+        "theory": "E total es suma vectorial de campos individuales."
+      }
+    ],
+    "example": {
+      "question": "Q=4 μC a 0,2 m.",
+      "solution": "E=9×10⁹×4×10⁻⁶/0,04=9×10⁵ N/C."
+    },
+    "exercise": {
+      "question": "E=200 N/C sobre q=3 μC. Fuerza.",
+      "solution": "6×10⁻⁴ N"
+    }
+  },
+  {
+    "id": "F61-27",
+    "subject": "Física",
+    "grade": 6,
+    "term": 1,
+    "pages": "33",
+    "title": "Potencial eléctrico y capacitancia",
+    "topics": [
+      {
+        "name": "Definición de potencial eléctrico",
+        "theory": "V=U/q; para carga puntual V=kQ/r con cero en infinito."
+      },
+      {
+        "name": "Diferencia de potencial",
+        "theory": "ΔV=ΔU/q; Wcampo=−qΔV; volt=J/C."
+      },
+      {
+        "name": "Relación entre potencial y campo eléctrico",
+        "theory": "Campo uniforme ΔV=−E·Δr; campo apunta hacia menor potencial."
+      },
+      {
+        "name": "Definición de capacitancia",
+        "theory": "C=Q/ΔV, faradio; placas paralelas C≈εA/d; energía almacenada CV²/2."
+      },
+      {
+        "name": "Capacitores y clasificación por material",
+        "theory": "Cerámico, electrolítico (polarizado), película y otros; dieléctrico influye en capacidad y tensión admisible."
+      },
+      {
+        "name": "Asociación de capacitores",
+        "theory": "Paralelo C_eq=ΣC; serie 1/C_eq=Σ1/C; mixto reduce grupos."
+      }
+    ],
+    "example": {
+      "question": "C=10 μF, V=12 V.",
+      "solution": "Q=120 μC; energía=0,00072 J."
+    },
+    "exercise": {
+      "question": "Dos capacitores 6 μF en serie.",
+      "solution": "3 μF"
+    }
+  },
+  {
+    "id": "F62-28",
+    "subject": "Física",
+    "grade": 6,
+    "term": 2,
+    "pages": "33",
+    "title": "Electrodinámica en los procesos productivos de la región",
+    "topics": [
+      {
+        "name": "Movimiento de cargas eléctricas",
+        "theory": "Corriente requiere portadores móviles y campo; metales electrones, electrolitos iones."
+      },
+      {
+        "name": "Sentido de la corriente eléctrica",
+        "theory": "Convencional de positivo a negativo por circuito externo; electrones en metal en sentido contrario."
+      },
+      {
+        "name": "Velocidad de la corriente eléctrica",
+        "theory": "Distinguir propagación de señal eléctrica (rápida) de velocidad de deriva v_d=I/(n|q|A), generalmente lenta."
+      },
+      {
+        "name": "Intensidad de corriente eléctrica",
+        "theory": "I=ΔQ/Δt, ampere=C/s."
+      }
+    ],
+    "example": {
+      "question": "12 C atraviesan una sección en 4 s.",
+      "solution": "I=3 A."
+    },
+    "exercise": {
+      "question": "Corriente 0,5 A durante 20 s. Carga.",
+      "solution": "10 C"
+    }
+  },
+  {
+    "id": "F62-29",
+    "subject": "Física",
+    "grade": 6,
+    "term": 2,
+    "pages": "33",
+    "title": "Resistencia eléctrica y diferencia de potencial",
+    "topics": [
+      {
+        "name": "Resistencia eléctrica y resistores",
+        "theory": "Oposición al paso de corriente, ohm (Ω); resistor es componente con resistencia definida."
+      },
+      {
+        "name": "Ley de Pouillet",
+        "theory": "R=ρL/A para conductor uniforme; depende de temperatura."
+      },
+      {
+        "name": "Resistividad",
+        "theory": "ρ propiedad del material en Ω·m."
+      },
+      {
+        "name": "Conductividad",
+        "theory": "σ=1/ρ, S/m."
+      },
+      {
+        "name": "Asociación de resistencias serie, paralelo y mixto",
+        "theory": "Serie R_eq=ΣR, misma I; paralelo 1/R_eq=Σ1/R, misma V; mixto reduce grupos."
+      },
+      {
+        "name": "Generadores y fuerza electromotriz",
+        "theory": "ε energía suministrada por unidad de carga; con resistencia interna r al entregar corriente, V=ε−Ir."
+      },
+      {
+        "name": "Ley de Ohm",
+        "theory": "V=IR para elemento óhmico en condiciones constantes."
+      }
+    ],
+    "example": {
+      "question": "Dos resistores 6 Ω y 3 Ω en paralelo a 12 V.",
+      "solution": "R_eq=2 Ω; I total=6 A."
+    },
+    "exercise": {
+      "question": "Resistor 4 Ω con 3 A. Voltaje.",
+      "solution": "12 V"
+    }
+  },
+  {
+    "id": "F62-30",
+    "subject": "Física",
+    "grade": 6,
+    "term": 2,
+    "pages": "33",
+    "title": "La energía y potencia de la corriente eléctrica en nuestra comunidad",
+    "topics": [
+      {
+        "name": "Efectos producidos por corriente",
+        "theory": "Térmico, magnético, luminoso, químico y fisiológico; evitar contacto con circuitos energizados."
+      },
+      {
+        "name": "Energía y potencia eléctrica",
+        "theory": "P=VI, E=Pt; 1 kWh=3,6×10⁶ J."
+      },
+      {
+        "name": "Ley de Joule",
+        "theory": "Q=I²Rt en resistor; P=I²R=V²/R."
+      },
+      {
+        "name": "Rendimiento de corriente eléctrica",
+        "theory": "η=P útil/P entrada×100 %; pérdidas térmicas reducen rendimiento."
+      },
+      {
+        "name": "Motores y transformadores",
+        "theory": "Motor convierte energía eléctrica en mecánica; transformador ideal de CA V₂/V₁=N₂/N₁, I₂/I₁=N₁/N₂."
+      }
+    ],
+    "example": {
+      "question": "Aparato de 600 W durante 2 h.",
+      "solution": "E=1,2 kWh=4,32 MJ."
+    },
+    "exercise": {
+      "question": "Resistor 10 Ω con 2 A. Potencia.",
+      "solution": "40 W"
+    }
+  },
+  {
+    "id": "F63-31",
+    "subject": "Física",
+    "grade": 6,
+    "term": 3,
+    "pages": "33",
+    "title": "Circuitos de corriente eléctrica para el avance tecnológico",
+    "topics": [
+      {
+        "name": "Definiciones de nodo y malla",
+        "theory": "Nodo unión de ramas a potencial común; malla lazo que no encierra otros lazos en circuito plano."
+      },
+      {
+        "name": "Leyes de Kirchhoff",
+        "theory": "En nodo ΣI=0 por conservación de carga; en lazo ΣΔV=0 por conservación de energía en circuitos concentrados estacionarios."
+      },
+      {
+        "name": "Ley de nodos y mallas",
+        "theory": "Asigna sentidos arbitrarios, escribe ecuaciones con signos coherentes y resuelve simultáneamente; corriente negativa indica sentido contrario."
+      }
+    ],
+    "example": {
+      "question": "Nodo recibe 5 A, salen 2 A y una rama desconocida.",
+      "solution": "5−2−I=0; I=3 A."
+    },
+    "exercise": {
+      "question": "Malla con fuente ideal 12 V y resistores 2 Ω y 4 Ω en serie. I.",
+      "solution": "2 A"
+    }
+  },
+  {
+    "id": "F63-32",
+    "subject": "Física",
+    "grade": 6,
+    "term": 3,
+    "pages": "33",
+    "title": "Fundamentos teóricos de campo magnético y electromagnetismo en la naturaleza",
+    "topics": [
+      {
+        "name": "Campos magnéticos producidos por materiales ferromagnéticos",
+        "theory": "Dominios magnéticos se alinean; polos norte y sur; líneas cerradas. B en tesla."
+      },
+      {
+        "name": "Campos magnéticos producidos por corrientes",
+        "theory": "Hilo largo B=μ₀I/(2πr); solenoide ideal B≈μ₀nI; dirección regla mano derecha."
+      },
+      {
+        "name": "Fuerza sobre carga en campo magnético uniforme",
+        "theory": "F=q v×B, módulo |q|vB senθ; perpendicular, no realiza trabajo sobre carga puntual."
+      },
+      {
+        "name": "Aplicaciones del electromagnetismo",
+        "theory": "Motores, generadores, relés, transformadores; inducción de Faraday ε=−NΔΦ/Δt, signo Lenz se opone al cambio de flujo."
+      }
+    ],
+    "example": {
+      "question": "Carga 2 μC a 1000 m/s perpendicular a B=0,5 T.",
+      "solution": "F=2×10⁻⁶×1000×0,5=0,001 N."
+    },
+    "exercise": {
+      "question": "Carga moviéndose paralela a B. Fuerza magnética.",
+      "solution": "0 N"
+    }
+  },
+  {
+    "id": "Q31-33",
+    "subject": "Química",
+    "grade": 3,
+    "term": 1,
+    "pages": "34-35",
+    "title": "Notación y nomenclatura de compuestos binarios oxigenados e hidrogenados de uso tecnológico e industrial",
+    "topics": [
+      {
+        "name": "Compuestos binarios oxigenados — óxidos básicos",
+        "theory": "Metal + oxígeno (habitualmente −2). Fórmula neutra con números de oxidación: Ca²⁺ y O²⁻ → CaO; Fe₂O₃ es óxido de hierro(III), trióxido de dihierro. Algunos óxidos metálicos son anfóteros."
+      },
+      {
+        "name": "Casos especiales de óxidos",
+        "theory": "Peróxidos contienen O₂²⁻ (Na₂O₂); superóxidos O₂⁻ (KO₂); óxidos salinos o mixtos, como Fe₃O₄, combinan estados de oxidación. El número −2 no vale para todos."
+      },
+      {
+        "name": "Óxidos o anhídridos",
+        "theory": "Muchos óxidos no metálicos son ácidos, como SO₃ y CO₂; no todos reaccionan con agua. CO₂ es dióxido de carbono, SO₃ trióxido de azufre."
+      },
+      {
+        "name": "Usos y aplicaciones de óxidos en las industrias",
+        "theory": "CaO en cemento; SiO₂ en vidrio; TiO₂ como pigmento. Evitar polvo e inhalación; consultar fichas de seguridad."
+      },
+      {
+        "name": "Compuestos binarios hidrogenados — hidruros metálicos",
+        "theory": "En hidruros salinos H tiene número −1, ej. NaH (hidruro de sodio), CaH₂. Algunos reaccionan peligrosamente con agua."
+      },
+      {
+        "name": "Hidruros no metálicos",
+        "theory": "Hidrácidos son soluciones acuosas como HCl(ac) ácido clorhídrico y H₂S(ac) ácido sulfhídrico; en gas son cloruro de hidrógeno y sulfuro de hidrógeno. Hidruros volátiles NH₃ (amoníaco), PH₃ (fosfano), y derivados como N₂H₄ (hidrazina) son distintos de hidrácidos."
+      },
+      {
+        "name": "Usos y aplicaciones en industria",
+        "theory": "HCl en procesos industriales controlados; NH₃ como precursor de fertilizantes. Son sustancias que requieren manejo especializado; no producir en aula sin protocolo."
+      }
+    ],
+    "example": {
+      "question": "Formula óxido de aluminio (III).",
+      "solution": "Al³⁺ y O²⁻: mínimo común 6, 2 Al y 3 O → Al₂O₃."
+    },
+    "exercise": {
+      "question": "Nombra FeO en Stock.",
+      "solution": "Óxido de hierro(II)"
+    }
+  },
+  {
+    "id": "Q32-34",
+    "subject": "Química",
+    "grade": 3,
+    "term": 2,
+    "pages": "34",
+    "title": "Notación y nomenclatura de compuestos ternarios básicos y ácidos de uso tecnológico e industrial",
+    "topics": [
+      {
+        "name": "Hidróxidos o bases",
+        "theory": "Contienen OH⁻; M(OH)n según carga del catión, ej. Ca(OH)₂, hidróxido de calcio. No confundir subíndice con coeficiente."
+      },
+      {
+        "name": "Hidróxidos dobles",
+        "theory": "Contienen dos cationes distintos y grupos hidroxilo, ej. capas de hidróxidos de Mg y Al con aniones compensadores; una fórmula formal debe mantener electroneutralidad."
+      },
+      {
+        "name": "Propiedades y aplicaciones de hidróxidos",
+        "theory": "Las bases acuosas elevan OH⁻, neutralizan ácidos; NaOH se emplea en industria de jabones y es corrosivo. Ca(OH)₂ en tratamiento de aguas."
+      },
+      {
+        "name": "Ácidos oxácidos",
+        "theory": "H, elemento central y O, ej. H₂SO₄ ácido sulfúrico, HNO₃ nítrico. Determina número de oxidación con suma cero. Tradicional: -oso para menor, -ico para mayor dentro de serie."
+      },
+      {
+        "name": "Casos especiales de oxácidos (meta, orto, piro y otros hidratados)",
+        "theory": "H₃PO₄ ortofosfórico; HPO₃ unidad formal metafosfórica, usualmente polimérica; H₄P₂O₇ pirofosfórico=2H₃PO₄−H₂O."
+      },
+      {
+        "name": "Derivados de oxácidos (tioácidos, sulfoácidos, peroxoácidos, halogenoácidos)",
+        "theory": "En tioácidos se sustituye O por S, ej. H₂S₂O₃ tiosulfúrico; sulfoácidos pueden designar ácidos ricos en S según nomenclatura histórica; en peroxoácidos existe enlace O–O, ej. H₂SO₅; derivados halogenados como HSO₃Cl contienen halógeno unido al centro. No aplicar una sustitución ciega a toda familia."
+      },
+      {
+        "name": "Propiedades y aplicaciones de oxácidos",
+        "theory": "Donan protones en agua según fuerza; H₃PO₄ tiene aplicaciones industriales; H₂SO₄ es corrosivo. No confundir concentración con fuerza."
+      }
+    ],
+    "example": {
+      "question": "Determina N.O. de S en H₂SO₄.",
+      "solution": "2(+1)+x+4(−2)=0; x=+6."
+    },
+    "exercise": {
+      "question": "Formula hidróxido de hierro(III).",
+      "solution": "Fe(OH)₃"
+    }
+  },
+  {
+    "id": "Q33-35",
+    "subject": "Química",
+    "grade": 3,
+    "term": 3,
+    "pages": "34",
+    "title": "Notación y nomenclatura de sales inorgánicas de uso tecnológico e industrial",
+    "topics": [
+      {
+        "name": "Iones monoatómicos y poliatómicos, sales inorgánicas",
+        "theory": "Na⁺, Cl⁻ son monoatómicos; SO₄²⁻, NH₄⁺ poliatómicos. Una sal combina cationes y aniones en proporción eléctricamente neutra."
+      },
+      {
+        "name": "Propiedades y características de sales",
+        "theory": "Generalmente sólidos iónicos; conducen cuando fundidos o disueltos si hay iones móviles; solubilidad depende de red y solvente."
+      },
+      {
+        "name": "Clasificación de sales",
+        "theory": "Hidrosales derivadas de hidrácidos (NaCl); oxisales contienen oxoaniones (Na₂SO₄)."
+      },
+      {
+        "name": "Sales neutras, ácidas, básicas, dobles y mixtas",
+        "theory": "Na₂SO₄ sin H ácido; NaHCO₃ conserva H ionizable; Cu₂(OH)₂CO₃ conserva OH; KAl(SO₄)₂ es doble catión; sales mixtas pueden contener diferentes aniones. Neutra no garantiza pH=7."
+      },
+      {
+        "name": "Casos especiales",
+        "theory": "Tiosales (Na₂S₂O₃) contienen derivados con S; sulfosales como Cu₃AsS₄ contienen aniones sulfurados; peroxosales como K₂S₂O₈ tienen O–O; halogenosales incluyen complejos halogenados como K₂PtCl₆. Terminología tradicional varía."
+      },
+      {
+        "name": "Sales hidratadas",
+        "theory": "Agua de cristalización en proporción definida, CuSO₄·5H₂O; se cuenta en masa molar."
+      },
+      {
+        "name": "Sales complejas",
+        "theory": "Contienen iones de coordinación, ej. K₄[Fe(CN)₆], catión central y ligandos; corchetes representan entidad compleja."
+      },
+      {
+        "name": "Litio y propiedades en vida cotidiana",
+        "theory": "Metal alcalino ligero; Li⁺ se usa en baterías recargables y sales industriales; extracción y reciclaje requieren atención ambiental."
+      }
+    ],
+    "example": {
+      "question": "Formula sulfato de aluminio.",
+      "solution": "Al³⁺ y SO₄²⁻; 2×3=3×2 → Al₂(SO₄)₃."
+    },
+    "exercise": {
+      "question": "Nombra NaHCO₃.",
+      "solution": "Hidrogenocarbonato (bicarbonato) de sodio"
+    }
+  },
+  {
+    "id": "Q41-36",
+    "subject": "Química",
+    "grade": 4,
+    "term": 1,
+    "pages": "35",
+    "title": "Tabla periódica de los elementos químicos en la naturaleza",
+    "topics": [
+      {
+        "name": "Historia de la tabla periódica",
+        "theory": "Döbereiner agrupó tríadas, Newlands propuso octavas, Mendeléiev ordenó por propiedades y masas dejando huecos, Moseley estableció número atómico."
+      },
+      {
+        "name": "Clasificación de los elementos",
+        "theory": "Metales, no metales y metaloides; bloques s, p, d y f según configuración electrónica."
+      },
+      {
+        "name": "Descripción de tabla moderna (grupos y períodos)",
+        "theory": "18 grupos y 7 períodos; elementos en grupo suelen compartir valencia química. Número atómico aumenta de izquierda a derecha."
+      },
+      {
+        "name": "Propiedades periódicas",
+        "theory": "Radio atómico suele bajar en período y subir en grupo; catión menor y anión mayor que átomo correspondiente. Energía de ionización y electronegatividad generalmente aumentan hacia arriba y derecha; afinidad electrónica presenta excepciones; carácter metálico crece hacia abajo e izquierda."
+      },
+      {
+        "name": "Importancia en preservación del medio ambiente",
+        "theory": "Permite anticipar reactividad, toxicidad y selección de materiales; la peligrosidad depende también de forma química y dosis."
+      }
+    ],
+    "example": {
+      "question": "Compara Na y Cl del mismo período.",
+      "solution": "Na tiene mayor radio y carácter metálico; Cl mayor electronegatividad."
+    },
+    "exercise": {
+      "question": "¿Cuántos grupos tiene la tabla moderna?",
+      "solution": "18"
+    }
+  },
+  {
+    "id": "Q41-37",
+    "subject": "Química",
+    "grade": 4,
+    "term": 1,
+    "pages": "35-36",
+    "title": "Estructura del átomo y configuración electrónica en armonía con el cosmos",
+    "topics": [
+      {
+        "name": "Modelos atómicos",
+        "theory": "Dalton átomos discretos; Thomson electrones en masa positiva; Perrin contribuyó a evidenciar carga electrónica; Rutherford núcleo; Bohr niveles cuantizados; Sommerfeld subniveles/órbitas elípticas históricas; Schrödinger función de onda; Planck cuantización de energía. Modelo actual usa orbitales, no órbitas clásicas."
+      },
+      {
+        "name": "Propiedades del núcleo",
+        "theory": "Z=protones; A=protones+neutrones (número másico, no masa atómica promedio); N=A−Z. Isótopos igual Z, isóbaros igual A, isótonos igual N."
+      },
+      {
+        "name": "Propiedades de nube electrónica, isoelectrónicos",
+        "theory": "Iones/átomos con mismo número de electrones, como Na⁺ y Ne (10); orbital es región descrita por probabilidad."
+      },
+      {
+        "name": "Radioactividad y clases",
+        "theory": "Alfa (núcleo He), beta (electrón/positrón), gamma (fotón); decaimiento espontáneo, semivida tiempo para reducir a mitad el número de núcleos radiactivos."
+      },
+      {
+        "name": "Fisión y fusión nuclear",
+        "theory": "Fisión divide núcleos pesados; fusión une ligeros; ambas pueden liberar energía por diferencia de masa E=mc². No son reacciones químicas."
+      },
+      {
+        "name": "Configuración electrónica",
+        "theory": "Orden de llenado aproximado Aufbau, regla de Hund, exclusión Pauli; s admite 2, p 6, d 10, f 14. Ej. Na 1s²2s²2p⁶3s¹; hay excepciones como Cr y Cu."
+      },
+      {
+        "name": "Números cuánticos",
+        "theory": "n=1,2,…; l=0,…,n−1; m_l=−l,…,+l; m_s=±1/2. Describen estados electrónicos."
+      }
+    ],
+    "example": {
+      "question": "Átomo neutro ²³Na con Z=11.",
+      "solution": "11 protones, 12 neutrones, 11 electrones; Na⁺ tiene 10 electrones."
+    },
+    "exercise": {
+      "question": "Configura O neutro (Z=8).",
+      "solution": "1s² 2s² 2p⁴"
+    }
+  },
+  {
+    "id": "Q42-38",
+    "subject": "Química",
+    "grade": 4,
+    "term": 2,
+    "pages": "35",
+    "title": "Enlaces químicos en los compuestos de la naturaleza",
+    "topics": [
+      {
+        "name": "Regla del octeto",
+        "theory": "Muchos átomos de grupos principales ganan, pierden o comparten electrones para completar capa de valencia; H busca dueto; existen excepciones (BF₃, radicales, hipervalentes)."
+      },
+      {
+        "name": "Clases de enlaces",
+        "theory": "Iónico por atracción de iones; covalente por pares compartidos, polar o apolar; coordinado cuando ambos electrones del par proceden inicialmente de un donante; metálico con electrones deslocalizados."
+      },
+      {
+        "name": "Estructura de Lewis",
+        "theory": "Cuenta electrones de valencia, conecta átomos, completa octetos y minimiza cargas formales; carga formal=valencia−no enlazantes−enlaces/2 (electrones enlazantes)."
+      },
+      {
+        "name": "Fuerzas intermoleculares",
+        "theory": "Dispersión London en todas las partículas, dipolo-dipolo en polares, puente de H con H enlazado a N/O/F y aceptor adecuado; influyen en ebullición y solubilidad. Van der Waals abarca interacciones débiles."
+      },
+      {
+        "name": "Propiedades de sustancias iónicas y covalentes",
+        "theory": "Iónicas suelen tener alto punto de fusión, conducen fundidas/disueltas; moleculares covalentes a menudo menor punto, redes covalentes pueden ser muy duras. Solubilidad depende de interacciones."
+      }
+    ],
+    "example": {
+      "question": "Dibuja Lewis de H₂O.",
+      "solution": "8 electrones de valencia; dos enlaces O–H y dos pares libres en O; molécula angular y polar."
+    },
+    "exercise": {
+      "question": "¿Qué enlace predomina en NaCl sólido?",
+      "solution": "Iónico"
+    }
+  },
+  {
+    "id": "Q42-39",
+    "subject": "Química",
+    "grade": 4,
+    "term": 2,
+    "pages": "35-36",
+    "title": "Reacciones químicas en procesos productivos",
+    "topics": [
+      {
+        "name": "Reacción química y ecuación",
+        "theory": "Reactivos forman productos reorganizando átomos; coeficientes indican proporciones y conservan elementos y carga."
+      },
+      {
+        "name": "Clases por mecanismo atómico",
+        "theory": "Síntesis A+B→AB; descomposición AB→A+B; sustitución simple A+BC→AC+B; doble sustitución AB+CD→AD+CB."
+      },
+      {
+        "name": "Reacciones por cambio de número de oxidación",
+        "theory": "Redox transfiere electrones, oxidación aumenta N.O., reducción disminuye; no redox sin cambio."
+      },
+      {
+        "name": "Reacciones por energía calorífica",
+        "theory": "Exotérmica ΔH<0 libera calor a presión constante; endotérmica ΔH>0 absorbe."
+      },
+      {
+        "name": "Reacciones por extensión",
+        "theory": "Reversibles pueden alcanzar equilibrio dinámico; irreversibles avanzan prácticamente en un sentido bajo condiciones dadas."
+      },
+      {
+        "name": "Otras reacciones",
+        "theory": "Combustión suele oxidar combustible; neutralización ácido-base; precipitación forma sólido poco soluble."
+      },
+      {
+        "name": "Factores que afectan reacciones en procesos productivos",
+        "theory": "Concentración, temperatura, presión de gases, superficie y catalizadores modifican velocidad; catalizador no altera K de equilibrio."
+      }
+    ],
+    "example": {
+      "question": "Clasifica 2H₂+O₂→2H₂O.",
+      "solution": "Síntesis, redox y exotérmica en condiciones usuales."
+    },
+    "exercise": {
+      "question": "Clasifica AgNO₃+NaCl→AgCl(s)+NaNO₃.",
+      "solution": "Doble sustitución, precipitación"
+    }
+  },
+  {
+    "id": "Q43-40",
+    "subject": "Química",
+    "grade": 4,
+    "term": 3,
+    "pages": "35",
+    "title": "Igualación de ecuaciones químicas en procesos productivos",
+    "topics": [
+      {
+        "name": "Escala redox",
+        "theory": "Orden de potenciales de reducción permite comparar tendencia relativa a reducirse bajo condiciones especificadas; agente oxidante acepta electrones, reductor dona."
+      },
+      {
+        "name": "Reglas de números de oxidación",
+        "theory": "Elemento libre=0, ion monoatómico=carga; O suele −2, H +1 salvo excepciones; suma igual carga de especie."
+      },
+      {
+        "name": "Método oxidación-reducción",
+        "theory": "Determina cambios de N.O., iguala electrones perdidos y ganados, ajusta átomos restantes y verifica."
+      },
+      {
+        "name": "Método ion-electrón (ácido, básico)",
+        "theory": "Separa semirreacciones; en ácido ajusta O con H₂O, H con H⁺ y carga con e⁻; en básico neutraliza H⁺ con OH⁻, simplifica agua. Iguala electrones y suma."
+      },
+      {
+        "name": "Método algebraico",
+        "theory": "Asigna coeficientes incógnitos, plantea conservación de cada elemento y carga, resuelve proporciones enteras mínimas."
+      }
+    ],
+    "example": {
+      "question": "Iguala Fe+O₂→Fe₂O₃.",
+      "solution": "4Fe+3O₂→2Fe₂O₃; Fe y O se conservan."
+    },
+    "exercise": {
+      "question": "Iguala Al+O₂→Al₂O₃.",
+      "solution": "4Al+3O₂→2Al₂O₃"
+    }
+  },
+  {
+    "id": "Q43-41",
+    "subject": "Química",
+    "grade": 4,
+    "term": 3,
+    "pages": "35",
+    "title": "Átomos, moles y moléculas de las sustancias",
+    "topics": [
+      {
+        "name": "Masa atómica absoluta y relativa",
+        "theory": "Masa de átomo en kg o u; masa relativa Ar promedio isotópico respecto a 1/12 de ¹²C, adimensional."
+      },
+      {
+        "name": "Masa molecular",
+        "theory": "Suma de masas atómicas; masa molar M en g/mol tiene valor numérico aproximado igual a masa molecular relativa. Para redes iónicas usar masa fórmula."
+      },
+      {
+        "name": "Mol y número de Avogadro",
+        "theory": "1 mol contiene exactamente 6,02214076×10²³ entidades; n=m/M; N=nN_A."
+      },
+      {
+        "name": "Volumen molar",
+        "theory": "V_m=V/n; gas ideal a 0 °C y 1 atm ≈22,4 L/mol, a 1 bar ≈22,7 L/mol. Indicar condiciones."
+      },
+      {
+        "name": "Densidad absoluta y relativa",
+        "theory": "ρ=m/V, relativa cociente respecto a referencia; no tiene unidades."
+      }
+    ],
+    "example": {
+      "question": "¿Cuántos moles y moléculas hay en 18 g de H₂O (M=18)?",
+      "solution": "n=1 mol; N≈6,022×10²³."
+    },
+    "exercise": {
+      "question": "¿Cuántos moles hay en 44 g de CO₂ (M=44)?",
+      "solution": "1 mol"
+    }
+  },
+  {
+    "id": "Q51-42",
+    "subject": "Química",
+    "grade": 5,
+    "term": 1,
+    "pages": "36",
+    "title": "Estequiometría: leyes gravimétricas",
+    "topics": [
+      {
+        "name": "Ley de conservación de masa (Lavoisier)",
+        "theory": "En reacción química de sistema cerrado, masa total se conserva; balancea ecuación antes de calcular moles."
+      },
+      {
+        "name": "Pureza de reactivos",
+        "theory": "%pureza=m pura/m muestra×100; usa masa pura para estequiometría."
+      },
+      {
+        "name": "Rendimiento de reacción",
+        "theory": "%=masa real/masa teórica×100."
+      },
+      {
+        "name": "Ley de proporciones definidas (Proust)",
+        "theory": "Compuesto puro de composición fija presenta misma relación de masas de elementos."
+      },
+      {
+        "name": "Reactivo límite y sobrante",
+        "theory": "Compara n/coeficiente; menor determina avance máximo y producto; calcula exceso restando consumo."
+      },
+      {
+        "name": "Composición centesimal",
+        "theory": "% elemento=número de átomos×masa atómica/masa molar×100."
+      },
+      {
+        "name": "Fórmulas empíricas y moleculares",
+        "theory": "Convierte masas a moles, divide entre menor, ajusta a enteros; molecular=empírica×(M real/M empírica)."
+      },
+      {
+        "name": "Ley de proporciones múltiples (Dalton)",
+        "theory": "Para dos elementos que forman varios compuestos, masas de uno que combinan con masa fija del otro guardan razones enteras sencillas."
+      },
+      {
+        "name": "Ley de proporciones recíprocas (Richter)",
+        "theory": "Masas de A y B que se combinan con masa fija de C guardan proporción relacionada por números sencillos con la combinación A–B."
+      },
+      {
+        "name": "Pesos equivalentes",
+        "theory": "Masa equivalente=M/factor de equivalencia, dependiente de reacción (H⁺ intercambiados, e⁻ u otra unidad)."
+      },
+      {
+        "name": "Aplicaciones estequiométricas",
+        "theory": "Predecir consumo, residuos, producto y eficiencia en procesos productivos."
+      }
+    ],
+    "example": {
+      "question": "2H₂+O₂→2H₂O. Con 4 g H₂ y exceso O₂ (M H₂=2, agua=18).",
+      "solution": "2 mol H₂→2 mol H₂O→36 g teóricos."
+    },
+    "exercise": {
+      "question": "De 50 g teóricos obtienes 40 g. Rendimiento.",
+      "solution": "80 %"
+    }
+  },
+  {
+    "id": "Q51-43",
+    "subject": "Química",
+    "grade": 5,
+    "term": 1,
+    "pages": "37",
+    "title": "El estado gaseoso: leyes volumétricas en la Madre Tierra",
+    "topics": [
+      {
+        "name": "Propiedades de gases",
+        "theory": "Ocupan recipiente, se comprimen y difunden; modelo ideal desprecia volumen molecular e interacciones."
+      },
+      {
+        "name": "Variables presión, temperatura y volumen",
+        "theory": "P fuerza/área, V espacio, T absoluta en K; n cantidad de sustancia; unidades coherentes con R."
+      },
+      {
+        "name": "Ley de Boyle",
+        "theory": "P₁V₁=P₂V₂ a T,n constantes."
+      },
+      {
+        "name": "Ley de Charles",
+        "theory": "V₁/T₁=V₂/T₂ a P,n constantes."
+      },
+      {
+        "name": "Ley de Gay-Lussac",
+        "theory": "P₁/T₁=P₂/T₂ a V,n constantes."
+      },
+      {
+        "name": "Ley combinada",
+        "theory": "P₁V₁/T₁=P₂V₂/T₂ para n fijo."
+      },
+      {
+        "name": "Ecuación de estado",
+        "theory": "PV=nRT; R=0,082057 L·atm/(mol·K) o 8,314 J/(mol·K)."
+      },
+      {
+        "name": "Ley de difusión de Graham",
+        "theory": "r₁/r₂=√(M₂/M₁), para efusión ideal a misma T (difusión aproximada)."
+      },
+      {
+        "name": "Ley de Avogadro",
+        "theory": "V/n constante a P,T fijas."
+      },
+      {
+        "name": "Ley de presiones parciales (Dalton)",
+        "theory": "P_total=ΣP_i; P_i=x_iP_total en mezcla ideal."
+      },
+      {
+        "name": "Ley de volúmenes de combinación",
+        "theory": "Volúmenes gaseosos a misma P,T guardan proporciones de coeficientes balanceados."
+      },
+      {
+        "name": "Estequiometría de gases",
+        "theory": "Convierte V a n usando PV=nRT, aplica coeficientes, vuelve a V si se pide."
+      }
+    ],
+    "example": {
+      "question": "Gas 2 L a 1 atm se comprime isotérmicamente a 0,5 L.",
+      "solution": "P₂=1×2/0,5=4 atm."
+    },
+    "exercise": {
+      "question": "1 mol ideal a 273,15 K y 1 atm. V aproximado.",
+      "solution": "22,4 L"
+    }
+  },
+  {
+    "id": "Q52-44",
+    "subject": "Química",
+    "grade": 5,
+    "term": 2,
+    "pages": "36",
+    "title": "Soluciones de uso cotidiano",
+    "topics": [
+      {
+        "name": "Soluciones y características",
+        "theory": "Mezclas homogéneas; soluto disperso molecular/iónicamente en disolvente; propiedades dependen de composición."
+      },
+      {
+        "name": "Clasificación según estado del disolvente",
+        "theory": "Sólidas (aleación), líquidas (sal en agua), gaseosas (aire)."
+      },
+      {
+        "name": "Clasificación según concentración",
+        "theory": "Diluida y concentrada son relativas; saturada en equilibrio con soluto a T dada; sobresaturada contiene más que equilibrio, metaestable."
+      },
+      {
+        "name": "Unidades físicas",
+        "theory": "%m/m=100 msoluto/msolución; %v/v=100 Vsoluto/Vsolución (a temperatura indicada); ppm=10⁶ fracción de masa, en agua diluida ≈mg/L si ρ≈1 kg/L."
+      },
+      {
+        "name": "Molaridad",
+        "theory": "M=nsoluto/Vsolución(L), depende de temperatura vía volumen."
+      },
+      {
+        "name": "Normalidad",
+        "theory": "N=equivalentes/L; N=M×factor de equivalencia específico de reacción."
+      },
+      {
+        "name": "Molalidad",
+        "theory": "m=nsoluto/kg disolvente, no kg de solución."
+      },
+      {
+        "name": "Fracción molar",
+        "theory": "X_i=n_i/Σn, suma=1."
+      },
+      {
+        "name": "Solubilidad",
+        "theory": "Máxima cantidad disuelta en equilibrio a T y P dadas; gases suelen ser más solubles a mayor presión parcial."
+      },
+      {
+        "name": "Dilución de soluciones",
+        "theory": "M₁V₁=M₂V₂ si moles de soluto se conservan y no hay reacción."
+      },
+      {
+        "name": "Estequiometría de soluciones",
+        "theory": "n=MV, usa relación de coeficientes; en neutralización específica equivalentes ácido=base."
+      }
+    ],
+    "example": {
+      "question": "Disuelve 5,85 g NaCl (58,5 g/mol) hasta 0,5 L.",
+      "solution": "n=0,1 mol; M=0,2 mol/L."
+    },
+    "exercise": {
+      "question": "Diluir 50 mL de 2 M hasta 200 mL. M.",
+      "solution": "0,5 M"
+    }
+  },
+  {
+    "id": "Q53-45",
+    "subject": "Química",
+    "grade": 5,
+    "term": 3,
+    "pages": "36",
+    "title": "Propiedades coligativas de las soluciones en la comunidad",
+    "topics": [
+      {
+        "name": "Propiedades de soluciones",
+        "theory": "En soluciones diluidas ideales, propiedades coligativas dependen del número efectivo de partículas, no de identidad, a igualdad de solvente."
+      },
+      {
+        "name": "Disminución de presión de vapor",
+        "theory": "Soluto no volátil reduce fracción molar del solvente y su presión de vapor."
+      },
+      {
+        "name": "Descenso crioscópico",
+        "theory": "ΔT_f=iK_f m; T de congelación disminuye."
+      },
+      {
+        "name": "Aumento ebulloscópico",
+        "theory": "ΔT_b=iK_b m; T de ebullición aumenta."
+      },
+      {
+        "name": "Ley de Raoult",
+        "theory": "P_solvente=X_solvente P° para solución ideal; si varios componentes volátiles, P_total=ΣX_iP_i°."
+      },
+      {
+        "name": "Presión osmótica",
+        "theory": "π=iMRT en solución diluida; presión que detiene ósmosis a través de membrana semipermeable. i factor de van't Hoff efectivo."
+      }
+    ],
+    "example": {
+      "question": "Solución acuosa 0,5 molal de soluto no electrolito, Kf=1,86.",
+      "solution": "ΔTf=1×1,86×0,5=0,93 °C; congela ≈−0,93 °C."
+    },
+    "exercise": {
+      "question": "Xagua=0,9; P°=20 kPa. Presión de vapor ideal.",
+      "solution": "18 kPa"
+    }
+  },
+  {
+    "id": "Q53-46",
+    "subject": "Química",
+    "grade": 5,
+    "term": 3,
+    "pages": "36",
+    "title": "Cinética y equilibrio químico en procesos productivos",
+    "topics": [
+      {
+        "name": "Velocidad de reacción",
+        "theory": "Cambio de concentración por tiempo, normalizado por coeficientes; v=k[A]^m[B]^n con órdenes experimentales, no siempre coeficientes."
+      },
+      {
+        "name": "Ley de masas",
+        "theory": "Para equilibrio aA+bB⇌cC+dD, expresión por actividades K=aC^c aD^d/(aA^a aB^b); aproximar con concentraciones o presiones relativas en sistemas ideales."
+      },
+      {
+        "name": "Constante de equilibrio",
+        "theory": "A T fija; sólidos y líquidos puros se omiten; Q de reacción indica sentido si Q<K avanza, si Q>K retrocede."
+      },
+      {
+        "name": "Cálculos de Kc y Kp",
+        "theory": "Kp=Kc(RT)^Δn para gases ideales con convenciones de unidades usuales; Δn=moles gaseosos productos−reactivos. Tabla inicial-cambio-equilibrio."
+      },
+      {
+        "name": "Equilibrio químico en procesos productivos",
+        "theory": "Le Châtelier: cambios de concentración, presión y T desplazan equilibrio; catalizador acelera llegada sin cambiar K. T cambia K."
+      }
+    ],
+    "example": {
+      "question": "A⇌B, equilibrio [A]=0,2 M y [B]=0,6 M.",
+      "solution": "Kc=0,6/0,2=3."
+    },
+    "exercise": {
+      "question": "Si K=5 y Q=2, sentido neto.",
+      "solution": "Hacia productos"
+    }
+  },
+  {
+    "id": "Q53-47",
+    "subject": "Química",
+    "grade": 5,
+    "term": 3,
+    "pages": "37",
+    "title": "Equilibrio ácido-base en procesos productivos",
+    "topics": [
+      {
+        "name": "Teorías Arrhenius, Brønsted-Lowry y Lewis",
+        "theory": "Arrhenius aumenta H₃O⁺ u OH⁻ en agua; Brønsted ácido dona H⁺, base acepta; Lewis ácido acepta par electrónico, base dona."
+      },
+      {
+        "name": "Escalas de pH y pOH",
+        "theory": "pH=−log a(H₃O⁺), pOH=−log a(OH⁻); en diluidas aproximar actividades por concentraciones. A 25 °C pH+pOH≈14; fuerza distingue grado de ionización, concentración cantidad por volumen."
+      },
+      {
+        "name": "Indicadores ácido-base",
+        "theory": "Cambian color en intervalo de pH por equilibrio entre formas; fenolftaleína incolora a rosa en medio básico; indicador universal cubre rango más amplio."
+      }
+    ],
+    "example": {
+      "question": "HCl diluido 0,001 M a 25 °C, disociación completa.",
+      "solution": "pH=−log(10⁻³)=3; pOH=11."
+    },
+    "exercise": {
+      "question": "NaOH 0,01 M ideal a 25 °C. pH.",
+      "solution": "12"
+    }
+  },
+  {
+    "id": "Q61-48",
+    "subject": "Química",
+    "grade": 6,
+    "term": 1,
+    "pages": "37",
+    "title": "Química del carbono",
+    "topics": [
+      {
+        "name": "Diferencia entre compuestos orgánicos e inorgánicos",
+        "theory": "Orgánicos suelen contener estructuras de carbono con C–H y otros grupos; CO₂, carbonatos y otros se clasifican convencionalmente como inorgánicos. No depende del origen vivo."
+      },
+      {
+        "name": "Composición de sustancias orgánicas",
+        "theory": "C y generalmente H, también O, N, S, P, halógenos; grupos funcionales determinan muchas propiedades."
+      },
+      {
+        "name": "Propiedades del átomo del carbono",
+        "theory": "Tetravalencia, catenación, enlaces simples y múltiples, isomería."
+      },
+      {
+        "name": "Hibridación y clasificación",
+        "theory": "sp³ tetraédrica ≈109,5°, sp² trigonal plana ≈120°, sp lineal 180°."
+      },
+      {
+        "name": "Enlace sigma y pi",
+        "theory": "Sigma solapamiento axial; pi lateral; simple=σ, doble=σ+π, triple=σ+2π."
+      },
+      {
+        "name": "Clases de fórmulas",
+        "theory": "Empírica proporción mínima, molecular número real, semidesarrollada muestra grupos, desarrollada enlaces, esquelética omite C/H implícitos."
+      },
+      {
+        "name": "Importancia de química del carbono",
+        "theory": "Biomoléculas, combustibles, polímeros y medicamentos; estudiar ciclo de carbono e impactos."
+      }
+    ],
+    "example": {
+      "question": "Etino HC≡CH: indica hibridación y enlaces.",
+      "solution": "Cada C es sp, C≡C contiene 1 σ+2 π."
+    },
+    "exercise": {
+      "question": "¿Cuántos enlaces π tiene un doble enlace C=C?",
+      "solution": "1"
+    }
+  },
+  {
+    "id": "Q61-49",
+    "subject": "Química",
+    "grade": 6,
+    "term": 1,
+    "pages": "38",
+    "title": "Los hidrocarburos y su importancia",
+    "topics": [
+      {
+        "name": "Notación y nomenclatura de saturados, insaturados y cíclicos",
+        "theory": "Cadena principal incluye enlaces múltiples relevantes; numerar para localizadores bajos conforme IUPAC; prefijos met-, et-, prop-, but-, pent-; sufijos -ano, -eno, -ino; ciclo- para anillo."
+      },
+      {
+        "name": "Alcanos, alquenos y alquinos",
+        "theory": "Acíclicos con solo simples CnH₂n+₂; un doble CnH₂n; un triple CnH₂n−₂. Cicloalcano monocíclico CnH₂n. Ej. propano, but-2-eno, propino."
+      },
+      {
+        "name": "Propiedades físicas y químicas",
+        "theory": "Generalmente apolares, insolubles en agua; ebullición tiende a aumentar con masa y disminuye con ramificación comparable. Alcanos combustión/sustitución, alquenos y alquinos adición; no todos reaccionan igual."
+      },
+      {
+        "name": "Petróleo y derivados",
+        "theory": "Mezcla separada por intervalos de ebullición en destilación fraccionada; gas, gasolina, queroseno, diésel y fracciones pesadas; refinación transforma fracciones."
+      },
+      {
+        "name": "Índice de octanos",
+        "theory": "Resistencia a detonación prematura comparada con patrones isooctano y n-heptano; no mide energía ni porcentaje literal de isooctano."
+      },
+      {
+        "name": "Importancia y uso",
+        "theory": "Combustibles, materias primas y lubricantes; emisiones y derrames motivan eficiencia, alternativas y gestión ambiental."
+      }
+    ],
+    "example": {
+      "question": "Nombra CH₃–CH=CH–CH₃.",
+      "solution": "4 C y doble enlace en 2: but-2-eno (posible isomería E/Z)."
+    },
+    "exercise": {
+      "question": "Fórmula molecular de pentano acíclico.",
+      "solution": "C₅H₁₂"
+    }
+  },
+  {
+    "id": "Q62-50",
+    "subject": "Química",
+    "grade": 6,
+    "term": 2,
+    "pages": "37-38",
+    "title": "Funciones orgánicas oxigenadas en la industria y medicina",
+    "topics": [
+      {
+        "name": "Notación y nomenclatura de alcoholes",
+        "theory": "R–OH, sufijo -ol, numerar OH; CH₃CH₂OH etanol, CH₃CHOHCH₃ propan-2-ol."
+      },
+      {
+        "name": "Notación y nomenclatura de éteres",
+        "theory": "R–O–R′, sistema alcoxi-alcano, CH₃OCH₂CH₃ metoxietano."
+      },
+      {
+        "name": "Notación y nomenclatura de aldehídos y cetonas",
+        "theory": "R–CHO termina -al (etanal); R–CO–R′ termina -ona (propanona), indicar posición carbonilo si necesario."
+      },
+      {
+        "name": "Notación y nomenclatura de ácidos carboxílicos",
+        "theory": "R–COOH, ácido ...oico; CH₃COOH ácido etanoico."
+      },
+      {
+        "name": "Notación y nomenclatura de ésteres",
+        "theory": "R–COO–R′, ...oato de alquilo; CH₃COOCH₂CH₃ etanoato de etilo."
+      },
+      {
+        "name": "Propiedades físicas y químicas",
+        "theory": "Alcoholes y ácidos forman puentes H; éteres aceptan pero no donan H; carbonilos polares. Oxidación de alcohol primario puede dar aldehído/ácido; secundario cetona. Ácidos neutralizan bases; ésteres pueden hidrolizarse."
+      },
+      {
+        "name": "Obtención de sustancias orgánicas oxigenadas",
+        "theory": "Fermentación produce etanol; oxidación controlada y esterificación son rutas generales; no ejecutar síntesis sin supervisión y condiciones adecuadas."
+      },
+      {
+        "name": "Usos y aplicaciones en industria y medicina",
+        "theory": "Alcoholes en disolventes y desinfección bajo formulaciones apropiadas, ésteres en aromas y materiales, ácidos en alimentos e industria; toxicidad depende de sustancia y exposición."
+      }
+    ],
+    "example": {
+      "question": "Identifica CH₃COOCH₃.",
+      "solution": "Grupo éster; etanoato de metilo."
+    },
+    "exercise": {
+      "question": "Nombra CH₃CH₂CHO.",
+      "solution": "Propanal"
+    }
+  },
+  {
+    "id": "Q63-51",
+    "subject": "Química",
+    "grade": 6,
+    "term": 3,
+    "pages": "37",
+    "title": "Sustancias orgánicas nitrogenadas y sales orgánicas de uso industrial y alimentario",
+    "topics": [
+      {
+        "name": "Notación y nomenclatura de aminas, amidas y nitrilos",
+        "theory": "Aminas RNH₂ (etanamina), secundarias R₂NH y terciarias R₃N; amidas RCONH₂ (etanamida); nitrilos R–C≡N (etanonitrilo), cuenta C del nitrilo en cadena."
+      },
+      {
+        "name": "Propiedades físicas y químicas",
+        "theory": "Aminas suelen ser bases débiles y forman sales de amonio; amidas resonantes, poco básicas; nitrilos polares; solubilidad depende de cadena y grupos."
+      },
+      {
+        "name": "Síntesis de sustancias orgánicas en industria y medicina",
+        "theory": "Formación de enlaces C–N, amidación e hidrólisis como familias conceptuales; selección de condiciones, pureza y control de residuos. No se detallan recetas experimentales peligrosas."
+      },
+      {
+        "name": "Obtención y aplicaciones en seguridad alimentaria",
+        "theory": "Sales de ácidos orgánicos como benzoato de sodio pueden actuar como conservantes en usos regulados; evaluar dosis, etiqueta y regulación; no son intercambiables con cualquier compuesto orgánico."
+      },
+      {
+        "name": "Urea y aplicación agroindustrial",
+        "theory": "CO(NH₂)₂, amida del ácido carbónico; fertilizante nitrogenado, su uso debe considerar pérdidas, dosis agronómica y protección de aguas."
+      }
+    ],
+    "example": {
+      "question": "Identifica CH₃CONH₂ y CH₃NH₂.",
+      "solution": "Etanamida (amida) y metanamina (amina), respectivamente."
+    },
+    "exercise": {
+      "question": "Nombra CH₃CN.",
+      "solution": "Etanonitrilo"
+    }
+  }
+]
