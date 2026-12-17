@@ -1,0 +1,2 @@
+AVENTURA 3.2 — Laboratorio AR y vídeo remoto
+Publicar mediante HTTPS. Requiere Internet para bibliotecas y señalización. En laptop, Vincular celular genera un QR de conexión; abre ese enlace desde el teléfono y activa cámara. Vídeo directo WebRTC sin audio ni grabación, detección local de las 30 tarjetas AR y QR AQ. Pausa o desvincula para detener cámara. Si WebRTC falla, el escáner de tarjetas continúa mediante Supabase. Sin TURN ni anclaje espacial. Consulta README.md del proyecto para instalar la migración 002 y la función vincular.
